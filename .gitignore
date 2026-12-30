@@ -1,0 +1,6 @@
+/target
+.DS_Store
+sao_s01e02_*.json
+*.ycd
+*.db
+*.sqlite*

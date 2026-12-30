@@ -1,0 +1,29 @@
+[package]
+name = "subs2s_rs"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/aramrw/subs2s_rs"
+description = "Smart subtitle-to-Anki SRS mining CLI and library built on yomichan_rs and ffmpeg"
+
+[lib]
+name = "subs2s_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "subs2s-rs"
+path = "src/main.rs"
+
+[dependencies]
+yomichan_rs = { version = "0.1.0", path = "../yomichan_rs", features = ["anki"] }
+clap = { version = "4", features = ["derive", "env"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+rayon = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+rusqlite = { version = "0.33.0", features = ["bundled"] }
+chrono = { version = "0.4", features = ["serde"] }
+crossterm = "0.28"
+toml = "0.8"
